@@ -5,3 +5,6 @@
   <div align="center">
     
 [rayshift](https://rayshift.io/na/818955183) [新book](https://theendofarottendream.atabook.org) [strawpage](https://oshimainoshiki.straw.page/) [click to see the obelings](https://faeriekingdomain.straw.page/)
+  <div align="center">
+
+[me 1](https://github.com/kamisama-no-kodomo) [me 2](https://github.com/SHIKISO)
