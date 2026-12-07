@@ -1,3 +1,6 @@
+<p align="center">
+<img src="https://github.com/V0RTlGERN/V0RTlGERN/blob/main/VID_20261207_165132-ezgif.com-resize.gif" width="200" />
+
 <div align="center">
   
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31x6e6pu5macedwiq53c6blk4eli&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=true&profanity=false&hide_remaster=true&bar_color=53b14f&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
