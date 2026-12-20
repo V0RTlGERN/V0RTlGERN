@@ -11,7 +11,7 @@
 [rayshift](https://rayshift.io/na/818955183) [新book](https://theendofarottendream.atabook.org) [strawpage](https://oshimainoshiki.straw.page/) [fun](https://faeriekingdomain.straw.page/)
   <div align="center">
 
-[me 1](https://github.com/kamisama-no-kodomo) [me 2](https://github.com/SHIKISO)
+[me 1](https://github.com/S0UYA) [me 2](https://github.com/SHIKISO)
 
   <div align="center">
 <details>
