@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://github.com/V0RTlGERN/V0RTlGERN/blob/main/FateViewer_2026-12-20_12-00-24-877.gif" width="500" />
+<img src="https://github.com/V0RTlGERN/V0RTlGERN/blob/main/FateViewer_2026-12-20_21-38-26-880.gif">
 
 <div align="center">
   
