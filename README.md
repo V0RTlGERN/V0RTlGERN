@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://github.com/V0RTlGERN/V0RTlGERN/blob/main/FateViewer_2026-12-20_21-38-26-880.gif">
+<img src="https://github.com/V0RTlGERN/V0RTlGERN/blob/main/Vortigern-photoretrica__fliter--dark-blue-sepia__channel--red__mode--normal.png" width="700" />
 
 <div align="center">
   
