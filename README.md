@@ -8,14 +8,12 @@
 
   <div align="center">
     
-[rayshift](https://rayshift.io/na/818955183) [新book](https://theendofarottendream.atabook.org) [strawpage](https://oshimainoshiki.straw.page/) [fun](https://faeriekingdomain.straw.page/)
+[𝓇𝒶𝓎𝓈𝒽𝒾𝒻𝓉](https://rayshift.io/na/818955183)  [𝒶𝓉𝒶](https://theendofarottendream.atabook.org)  [𝓈𝓉𝓇𝒶𝓌](https://oshimainoshiki.straw.page/)  [𝓂𝓎 𝒹ℴ𝓂𝒶𝒾𝓃~](https://faeriekingdomain.straw.page/)
   <div align="center">
-
-[me 1](https://github.com/S0UYA) [me 2](https://github.com/SHIKISO)
 
   <div align="center">
 <details>
-<summary>mentions</summary>
+<summary>🇲​🇪​🇳​🇹​🇮​🇴​🇳​🇸</summary>
     
   [ponytown-vietnam](https://github.com/ponytown-vietnam) , [the tempist](https://github.com/THE-TEMPIST) , [everypony](https://github.com/pt-everypony) , [bug-town](https://github.com/bug-town) , [pt-rewards](https://github.com/Ponytowns-rewards) tysm!
   </details>
